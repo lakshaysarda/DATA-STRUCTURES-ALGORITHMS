@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/lakshaysarda/DSA/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/lakshaysarda/DSA/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/lakshaysarda/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/lakshaysarda/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/lakshaysarda/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/lakshaysarda/DSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/lakshaysarda/DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/lakshaysarda/DSA/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/lakshaysarda/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/lakshaysarda/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/lakshaysarda/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/lakshaysarda/DSA/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/lakshaysarda/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/lakshaysarda/DSA/tree/master/0200-number-of-islands) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/lakshaysarda/DSA/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/lakshaysarda/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0222-count-complete-tree-nodes](https://github.com/lakshaysarda/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0410-split-array-largest-sum](https://github.com/lakshaysarda/DSA/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/lakshaysarda/DSA/tree/master/0493-reverse-pairs) |
