@@ -7,6 +7,9 @@ public:
         return ;
     }     
 
+     if(db.size() == n) 
+       return;
+
    
 
     for ( int i =index ; i< 10 ;i++){ 
