@@ -7,7 +7,7 @@ public:
         return ;
     }     
 
-     if(db.size() == n) 
+     if(db.size() == n || sum>=n) 
        return;
 
    
