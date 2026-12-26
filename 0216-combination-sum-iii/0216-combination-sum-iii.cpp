@@ -1,14 +1,16 @@
 class Solution {
 public:  
    void solve(int k, int n , int index , vector<int>db ,int sum ,vector<vector<int>>&ans){
-
+    
+    
+    
+    if (sum >n ) return ;
     if(sum == n && db.size() == k) {
         ans.push_back(db);
         return ;
     }     
 
-     if(db.size() == n || sum>=n) 
-       return;
+     
 
    
 
